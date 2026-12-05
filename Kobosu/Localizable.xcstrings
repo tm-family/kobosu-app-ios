@@ -630,6 +630,23 @@
         }
       }
     },
+    "このアプリのプログラム・絵・文章は、著作権で保護されています。許可なく複製・改変・再配布することはできません。" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The program, artwork, and text of this app are protected by copyright. They may not be copied, modified, or redistributed without permission."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このアプリのプログラム・絵・文章は、著作権で保護されています。許可なく複製・改変・再配布することはできません。"
+          }
+        }
+      }
+    },
     "この内容で投稿する" : {
       "extractionState" : "manual",
       "localizations" : {

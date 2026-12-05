@@ -3,7 +3,7 @@
 //  Kobosu
 //
 //  設定（デザイン案 13）。プライバシーを先頭に置く。
-//  アプリロックの切り替え・すべてのデータを削除・運営への連絡先・利用規約とプライバシーポリシー・ライセンス表記。
+//  アプリロックの切り替え・すべてのデータを削除・運営への連絡先・利用規約とプライバシーポリシー・ライセンス表記・著作権表示。
 //  運営の連絡先と規約の URL は SupportInfo に置く。nil のものは出さない。
 //
 
@@ -162,8 +162,21 @@ struct SettingsView: View {
             }
         } header: {
             sectionTitle("このアプリについて")
+        } footer: {
+            copyrightNotice
         }
         .listRowBackground(Palette.card)
+    }
+
+    /// このアプリの著作権表示と、その説明（一覧のいちばん下。ほかの footer と同じ注記の文字で控えめに出す）
+    private var copyrightNotice: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(verbatim: AppCopyright.notice)
+                .accessibilityIdentifier("settings.copyright")
+            Text(AppCopyright.description)
+                .accessibilityIdentifier("settings.copyrightDescription")
+        }
+        .kobosuMetaLabel()
     }
 
     private func linkRow(_ title: LocalizedStringResource, url: URL) -> some View {
